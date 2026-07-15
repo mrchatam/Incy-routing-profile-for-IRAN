@@ -2,16 +2,24 @@
 
 **English:** [README_EN.md](README_EN.md)
 
-<p align="center" dir="rtl">
-  <a href="https://mrchatam.github.io/incy-iran-routing/install.html" style="display:inline-block;background-color:#0066FF;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">باز کردن در INCY</a>
-  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html" style="display:inline-block;background-color:#555555;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">نصب یک‌بار</a>
-</p>
+پروفایل مسیریابی برای کلاینت [INCY VPN](https://incy.cc)، بهینه‌شده برای کاربران ایران. ترافیک داخلی مستقیم عبور می‌کند، بقیه از VPN پروکسی می‌شود، و تبلیغات، بدافزار، فیشینگ و ماینر مسدود می‌شوند.
 
-<p align="center"><sub>روی دستگاهی با <a href="https://incy.cc">INCY</a> نصب‌شده دکمه آبی را بزنید.</sub></p>
+**INCY:** [وب‌سایت](https://incy.cc) · [دانلود اپ](https://github.com/INCY-DEV/incy-platforms) · [گیت‌هاب](https://github.com/INCY-DEV)
+
+## نصب آسان
+
+اول **[INCY](https://incy.cc)** را نصب کنید ([iOS / Android / Desktop](https://github.com/INCY-DEV/incy-platforms)). یک اشتراک VPN هم در INCY لازم است — این مخزن فقط **قوانین مسیریابی** را اضافه می‌کند، نه سرور.
+
+| گزینه | توضیح | نصب |
+|-------|-------|---|
+| **پیشنهادی** | به‌روزرسانی خودکار وقتی این مخزن تغییر کند | [**نصب ←**](https://mrchatam.github.io/incy-iran-routing/install.html) |
+| **یک‌بار** | import یک‌بار، بدون به‌روزرسانی خودکار | [**نصب ←**](https://mrchatam.github.io/incy-iran-routing/install-onetime.html) |
+
+روی **نصب ←** بزنید → INCY باز می‌شود → import را تأیید کنید → پروفایل **IR** در بخش **Routing** فعال می‌شود.
+
+**اگر لینک کار نکرد:** README را در Safari (iOS) یا Chrome (Android) باز کنید، نه اپ GitHub.
 
 ---
-
-پروفایل مسیریابی برای کلاینت [INCY VPN](https://incy.cc)، بهینه‌شده برای کاربران ایران. ترافیک داخلی مستقیم عبور می‌کند، بقیه از VPN پروکسی می‌شود، و تبلیغات، بدافزار، فیشینگ و ماینر مسدود می‌شوند.
 
 ## این پروفایل چه کاری انجام می‌دهد
 
@@ -25,27 +33,7 @@
 | **مسدود** | تبلیغات، بدافزار، فیشینگ، ماینر |
 | **ترتیب مسیریابی** | block → proxy → direct |
 
-## نحوه استفاده در INCY
-
-1. [INCY](https://incy.cc) را روی دستگاه نصب کنید (iOS، Android یا Desktop).
-2. اول یک اشتراک VPN در INCY اضافه کنید — این پروفایل فقط **قوانین مسیریابی** را تنظیم می‌کند، نه سرورها.
-3. دکمه **باز کردن در INCY** بالا را بزنید — صفحهٔ میانی باز می‌شود و INCY را اجرا می‌کند.
-4. INCY import را می‌پرسد — تأیید کنید.
-5. پروفایل **IR** اضافه و فعال می‌شود.
-6. در INCY بروید به **Routing** — پروفایل **IR** باید فعال باشد.
-
-**اگر دکمه کار نکرد:**
-
-| پلتفرم | راه‌حل |
-|--------|--------|
-| **iPhone / iPad** | README را در **Safari** باز کنید (نه اپ GitHub)، دکمه را بزنید. |
-| **Android** | در **Chrome** باز کنید و دکمه را بزنید. |
-| **Windows / macOS / Linux** | دکمه را بزنید — سیستم‌عامل باید INCY را باز کند. |
-| **هر دستگاه** | لینک پایین را کپی و در مرورگر paste کنید، یا QR بسازید. |
-
-> GitHub لینک مستقیم `incy://` را در README پشتیبانی نمی‌کند. دکمه‌ها از [`docs/`](docs/) یک redirect HTTPS استفاده می‌کنند.
-
-## نصب با یک کلیک
+## لینک مستقیم (پیشرفته)
 
 **پیشنهادی — به‌روزرسانی خودکار از این مخزن:**
 
@@ -91,7 +79,7 @@ incy://routing/onadd/eyJpZCI6IjFiOTRjYjlhLTlkMjMtNDc2YS04NTRhLWFhYWNmOTYxYjVjNSI
 
 ## پیش‌نیاز
 
-- کلاینت INCY (iOS / Android / Desktop)
+- [INCY](https://incy.cc) — [دانلود](https://github.com/INCY-DEV/incy-platforms) · [GitHub](https://github.com/INCY-DEV)
 - اشتراک VPN در INCY (این پروفایل فقط مسیریابی را تنظیم می‌کند)
 
 ---
