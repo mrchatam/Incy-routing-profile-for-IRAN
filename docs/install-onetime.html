@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install in INCY — IR Routing Profile</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    a.button { display: inline-block; background: #555; color: #fff; text-decoration: none; padding: .75rem 1.25rem; border-radius: .5rem; font-weight: 600; }
+    code { display: block; word-break: break-all; background: #f4f4f4; padding: .75rem; border-radius: .25rem; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <h1>IR Routing Profile (one-time)</h1>
+  <p>Opening INCY…</p>
+  <p><a class="button" id="open" href="#">Install in INCY</a></p>
+  <p>If nothing happens, copy this link and paste it into your browser:</p>
+  <code id="link"></code>
+  <script>
+    var deeplink = "incy://routing/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json";
+    document.getElementById("link").textContent = deeplink;
+    var a = document.getElementById("open");
+    a.href = deeplink;
+    a.textContent = "Install in INCY";
+    window.location.replace(deeplink);
+  </script>
+</body>
+</html>

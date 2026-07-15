@@ -2,10 +2,10 @@
 
 [English](#english) | [فارسی](#فارسی)
 
-[![Open in INCY](https://img.shields.io/badge/Open_in-INCY-0066FF?style=for-the-badge)](incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
-[![Install (one-time)](https://img.shields.io/badge/Install-One--time-555?style=for-the-badge)](incy://routing/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
+[![Open in INCY](https://img.shields.io/badge/Open_in-INCY-0066FF?style=for-the-badge)](https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install.html)
+[![Install (one-time)](https://img.shields.io/badge/Install-One--time-555?style=for-the-badge)](https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install-onetime.html)
 
-> **Tap the blue button** on a phone/tablet/PC with [INCY](https://incy.cc) installed. If nothing happens, see [How to use in INCY](#how-to-use-in-incy) below.
+> **Tap the blue button** on a phone/tablet/PC with [INCY](https://incy.cc) installed. GitHub blocks direct `incy://` links on badges, so buttons open a small redirect page first.
 
 ---
 
@@ -29,7 +29,7 @@ A routing profile for [INCY VPN](https://incy.cc) clients, optimized for users i
 
 1. Install [INCY](https://incy.cc) on your device (iOS, Android, or Desktop).
 2. Add a VPN subscription in INCY first — this profile only sets **routing rules**, not servers.
-3. Click **[Open in INCY](#incy-routing-profile-for-iran--پروفایل-مسیریابی-incy-برای-ایران)** at the top of this page (or use the links below).
+3. Click **Open in INCY** at the top of this page — it opens a redirect page, then launches INCY.
 4. INCY opens and asks to import the routing profile — confirm.
 5. The profile **IR** is added and activated (`onadd` = add + turn on).
 6. In INCY go to **Routing** — you should see **IR** as the active profile.
@@ -43,7 +43,9 @@ A routing profile for [INCY VPN](https://incy.cc) clients, optimized for users i
 | **Windows / macOS / Linux** | Click the button in your browser — OS should ask to open INCY. If not, copy the `incy://…` link and paste into your browser address bar. |
 | **Any device** | Generate a QR code from the link below and scan it with INCY. |
 
-> **Why `incy://`?** INCY registers this URL scheme on every platform. There is no separate web page — the link talks directly to the app. Works the same on iOS, Android, and Desktop as long as INCY is installed.
+> **Why a redirect page?** GitHub strips custom `incy://` links from README buttons (so they only opened the badge image). The redirect pages in [`docs/`](docs/) forward to INCY over HTTPS. Enable **GitHub Pages** once: repo **Settings → Pages → Build from branch `main` / folder `/docs`**.
+
+> **Why `incy://`?** INCY registers this URL scheme on iOS, Android, and Desktop. The redirect page sends you there automatically.
 
 ### Install with one tap
 
@@ -120,7 +122,7 @@ Based on the [INCY deep links documentation](https://incy.gitbook.io/docs/docs-e
 | **مسدود** | تبلیغات، بدافزار، فیشینگ، ماینر |
 | **ترتیب مسیریابی** | block → proxy → direct |
 
-[![باز کردن در INCY](https://img.shields.io/badge/باز_کردن_در-INCY-0066FF?style=for-the-badge)](incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
+[![باز کردن در INCY](https://img.shields.io/badge/باز_کردن_در-INCY-0066FF?style=for-the-badge)](https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install.html)
 
 ### نحوه استفاده در INCY
 
