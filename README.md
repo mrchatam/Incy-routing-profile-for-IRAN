@@ -2,14 +2,9 @@
 
 **English:** [README_EN.md](README_EN.md)
 
-<p align="center">
-  <a href="https://mrchatam.github.io/incy-iran-routing/install.html">
-    <img src="https://img.shields.io/badge/باز_کردن_در-INCY-0066FF?style=for-the-badge" alt="باز کردن در INCY">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html">
-    <img src="https://img.shields.io/badge/نصب-یک‌بار-555?style=for-the-badge" alt="نصب یک‌بار">
-  </a>
+<p align="center" dir="rtl">
+  <a href="https://mrchatam.github.io/incy-iran-routing/install.html" style="display:inline-block;background-color:#0066FF;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">باز کردن در INCY</a>
+  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html" style="display:inline-block;background-color:#555555;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">نصب یک‌بار</a>
 </p>
 
 <p align="center"><sub>روی دستگاهی با <a href="https://incy.cc">INCY</a> نصب‌شده دکمه آبی را بزنید.</sub></p>

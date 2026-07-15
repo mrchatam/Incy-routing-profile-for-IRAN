@@ -3,13 +3,8 @@
 **فارسی:** [README.md](README.md)
 
 <p align="center">
-  <a href="https://mrchatam.github.io/incy-iran-routing/install.html">
-    <img src="https://img.shields.io/badge/Open_in-INCY-0066FF?style=for-the-badge" alt="Open in INCY">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html">
-    <img src="https://img.shields.io/badge/Install-One--time-555?style=for-the-badge" alt="Install one-time">
-  </a>
+  <a href="https://mrchatam.github.io/incy-iran-routing/install.html" style="display:inline-block;background-color:#0066FF;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">Open in INCY</a>
+  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html" style="display:inline-block;background-color:#555555;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif;margin:6px;">Install one-time</a>
 </p>
 
 <p align="center"><sub>Tap the blue button on a device with <a href="https://incy.cc">INCY</a> installed.</sub></p>
