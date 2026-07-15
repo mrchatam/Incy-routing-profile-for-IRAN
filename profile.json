@@ -1,7 +1,7 @@
 {
   "id": "1b94cb9a-9d23-476a-854a-aaacf961b5c5",
   "Name": "IR",
-  "description": "Пользовательский профиль",
+  "description": "Custom routing profile for Iran",
   "type": "CUSTOM",
   "GlobalProxy": true,
   "RemoteDNSType": "DoH",
