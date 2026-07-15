@@ -3,11 +3,11 @@
 **English:** [README_EN.md](README_EN.md)
 
 <p align="center">
-  <a href="https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install.html">
+  <a href="https://mrchatam.github.io/incy-iran-routing/install.html">
     <img src="https://img.shields.io/badge/باز_کردن_در-INCY-0066FF?style=for-the-badge" alt="باز کردن در INCY">
   </a>
   &nbsp;&nbsp;
-  <a href="https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install-onetime.html">
+  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html">
     <img src="https://img.shields.io/badge/نصب-یک‌بار-555?style=for-the-badge" alt="نصب یک‌بار">
   </a>
 </p>
@@ -55,7 +55,7 @@
 **پیشنهادی — به‌روزرسانی خودکار از این مخزن:**
 
 ```
-incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json
+incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/incy-iran-routing/main/profile.json
 ```
 
 **وارد کردن یک‌بار (بدون به‌روزرسانی خودکار):**

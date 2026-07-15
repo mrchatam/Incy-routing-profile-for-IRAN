@@ -3,11 +3,11 @@
 **فارسی:** [README.md](README.md)
 
 <p align="center">
-  <a href="https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install.html">
+  <a href="https://mrchatam.github.io/incy-iran-routing/install.html">
     <img src="https://img.shields.io/badge/Open_in-INCY-0066FF?style=for-the-badge" alt="Open in INCY">
   </a>
   &nbsp;&nbsp;
-  <a href="https://mrchatam.github.io/Incy-routing-profile-for-IRAN/install-onetime.html">
+  <a href="https://mrchatam.github.io/incy-iran-routing/install-onetime.html">
     <img src="https://img.shields.io/badge/Install-One--time-555?style=for-the-badge" alt="Install one-time">
   </a>
 </p>
@@ -55,7 +55,7 @@ A routing profile for [INCY VPN](https://incy.cc) clients, optimized for users i
 **Recommended — auto-update from this repo:**
 
 ```
-incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json
+incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/incy-iran-routing/main/profile.json
 ```
 
 **One-time import (no auto-updates):**
