@@ -2,6 +2,11 @@
 
 [English](#english) | [فارسی](#فارسی)
 
+[![Open in INCY](https://img.shields.io/badge/Open_in-INCY-0066FF?style=for-the-badge)](incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
+[![Install (one-time)](https://img.shields.io/badge/Install-One--time-555?style=for-the-badge)](incy://routing/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
+
+> **Tap the blue button** on a phone/tablet/PC with [INCY](https://incy.cc) installed. If nothing happens, see [How to use in INCY](#how-to-use-in-incy) below.
+
 ---
 
 ## English
@@ -19,6 +24,26 @@ A routing profile for [INCY VPN](https://incy.cc) clients, optimized for users i
 | **Direct (bypass VPN)** | Iranian sites & IPs, private networks, Iranian CDNs (Arvan, Derak, IranServer, ParsPack) |
 | **Blocked** | Ads, malware, phishing, cryptominers |
 | **Route order** | block → proxy → direct |
+
+### How to use in INCY
+
+1. Install [INCY](https://incy.cc) on your device (iOS, Android, or Desktop).
+2. Add a VPN subscription in INCY first — this profile only sets **routing rules**, not servers.
+3. Click **[Open in INCY](#incy-routing-profile-for-iran--پروفایل-مسیریابی-incy-برای-ایران)** at the top of this page (or use the links below).
+4. INCY opens and asks to import the routing profile — confirm.
+5. The profile **IR** is added and activated (`onadd` = add + turn on).
+6. In INCY go to **Routing** — you should see **IR** as the active profile.
+
+**If the button does nothing:**
+
+| Platform | What to try |
+|----------|-------------|
+| **iPhone / iPad** | Open this README in **Safari** (not the GitHub app), then tap the button. Or copy the link below and paste into Safari's address bar. |
+| **Android** | Open in **Chrome**, tap the button. Or long-press → copy link → paste in Chrome. |
+| **Windows / macOS / Linux** | Click the button in your browser — OS should ask to open INCY. If not, copy the `incy://…` link and paste into your browser address bar. |
+| **Any device** | Generate a QR code from the link below and scan it with INCY. |
+
+> **Why `incy://`?** INCY registers this URL scheme on every platform. There is no separate web page — the link talks directly to the app. Works the same on iOS, Android, and Desktop as long as INCY is installed.
 
 ### Install with one tap
 
@@ -94,6 +119,19 @@ Based on the [INCY deep links documentation](https://incy.gitbook.io/docs/docs-e
 | **مستقیم (بدون VPN)** | سایت‌ها و IPهای ایران، شبکه خصوصی، CDNهای ایرانی (آروان، دِرَک، ایران‌سرور، پارس‌پک) |
 | **مسدود** | تبلیغات، بدافزار، فیشینگ، ماینر |
 | **ترتیب مسیریابی** | block → proxy → direct |
+
+[![باز کردن در INCY](https://img.shields.io/badge/باز_کردن_در-INCY-0066FF?style=for-the-badge)](incy://autorouting/onadd/https://raw.githubusercontent.com/mrchatam/Incy-routing-profile-for-IRAN/main/profile.json)
+
+### نحوه استفاده در INCY
+
+1. [INCY](https://incy.cc) را روی دستگاه نصب کنید (iOS، Android یا Desktop).
+2. اول یک اشتراک VPN در INCY اضافه کنید — این پروفایل فقط **قوانین مسیریابی** را تنظیم می‌کند، نه سرورها.
+3. دکمه **باز کردن در INCY** بالا را بزنید (یا لینک‌های پایین).
+4. INCY باز می‌شود و import را می‌پرسد — تأیید کنید.
+5. پروفایل **IR** اضافه و فعال می‌شود.
+6. در INCY بروید به **Routing** — پروفایل **IR** باید فعال باشد.
+
+**اگر دکمه کار نکرد:** در iOS از Safari استفاده کنید (نه اپ GitHub). در Android از Chrome. لینک را کپی و در نوار آدرس مرورگر paste کنید، یا QR از لینک بسازید و با INCY اسکن کنید.
 
 ### نصب با یک کلیک
 
